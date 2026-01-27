@@ -1,5 +1,7 @@
 ## SpeakEasy
 
+Live App: https://speak-easy-frontend-eta.vercel.app/
+
 A full‑stack language exchange app where learners can discover partners, send/accept friend requests, chat in real time, and share instant video call links. Built with a Node/Express + MongoDB backend and a React + Vite frontend, integrating Stream Chat for messaging and optional video call link sharing.
 
 ### Key Features
